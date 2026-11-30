@@ -1,0 +1,55 @@
+{
+  "num_images": 548,
+  "num_instances": 38759,
+  "avg_instances_per_image": 70.72810218978103,
+  "max_instances_per_image": 317,
+  "median_box_area_px2": 520.0,
+  "median_box_side_px": 22.80350850198276,
+  "tiny_lt_16x16_pct": 30.83154880156867,
+  "small_lt_32x32_pct": 68.56472045202405,
+  "medium_32_96_pct": 28.679790500270908,
+  "large_gt_96x96_pct": 2.755489047705049,
+  "class_counts": {
+    "pedestrian": 8844,
+    "people": 5125,
+    "bicycle": 1287,
+    "car": 14064,
+    "van": 1975,
+    "truck": 750,
+    "tricycle": 1045,
+    "awning-tricycle": 532,
+    "bus": 251,
+    "motor": 4886
+  },
+  "base_classes": [
+    "pedestrian",
+    "people",
+    "car",
+    "van",
+    "truck",
+    "bus",
+    "motor"
+  ],
+  "novel_classes": [
+    "awning-tricycle",
+    "bicycle",
+    "tricycle"
+  ],
+  "top_resolutions": [
+    {
+      "width": 1360,
+      "height": 765,
+      "count": 408
+    },
+    {
+      "width": 960,
+      "height": 540,
+      "count": 121
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "count": 19
+    }
+  ]
+}
